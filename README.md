@@ -1,6 +1,6 @@
-# Survive, Pacil! — Python Launcher + TypeScript Project
+# Survive, Pacil! (Python Launcher + TypeScript Project)
 
-Proyek Kelompok **Dasar-Dasar Pemrograman 1 (DDP 1)** — Semester Gasal 2026/2027  
+Proyek Kelompok **Dasar-Dasar Pemrograman 1 (DDP 1)**  Semester Gasal 2026/2027  
 **Anggota Kelompok:** Tubagus Mohammad Fahri Arrazi, Shinta Maharani Kalyna, Widia Talenta Silalahi 
 **Video Demonstrasi:** 
 

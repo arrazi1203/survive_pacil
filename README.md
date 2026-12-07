@@ -9,7 +9,7 @@ Proyek **Survive, Pacil!** versi lengkap (TypeScript/React, seluruh aset karakte
 ## Cara Menjalankan di VS Code
 1. Clone repositori ini:
    ```bash
-   git clone [https://github.com/arrazi1203/survive_pacil.git](https://github.com/arrazi1203/survive_pacil.git)
+   git clone https://github.com/arrazi1203/survive_pacil.git survive_pacil_uji
    cd survive_pacil
 2. Buka folder tersebut di VS Code, lalu install dependensi frontend (membutuhkan Node.js):
    ```bash

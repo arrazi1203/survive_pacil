@@ -1,0 +1,8 @@
+{
+  "name": "Remix Survive, Pacil!",
+  "description": "Game visual novel dan simulasi literasi keuangan 30 hari kehidupan mahasiswa Fasilkom UI bersama Panda, Palem, dan Pacul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

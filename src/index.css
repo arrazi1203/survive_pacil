@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-airplane: #80B0E8;
+  --color-peony: #FFC0C0;
+  --color-tropical: #008471;
+  --color-lavender: #D1CAEA;
+  --color-limeade: #D6D35F;
+  --color-tomato: #C45F3F;
+  --color-puresun: #F4D242;
+  --color-monet: #898E46;
+  --color-bubblegum: #F29CC3;
+  --color-paper: #FBF7EE;
+  --color-ink: #1F2925;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Fredoka", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    background-color: #fbf7ee;
+    color: #1f2925;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Ruled notebook paper pattern matching the laptop mockup */
+.notebook-paper {
+  background-color: #fbf7ee;
+  background-image:
+    linear-gradient(90deg, transparent 52px, rgba(196, 95, 63, 0.28) 52px, rgba(196, 95, 63, 0.28) 54px, transparent 54px),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 31px,
+      rgba(137, 142, 70, 0.22) 31px,
+      rgba(137, 142, 70, 0.22) 32px
+    );
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
